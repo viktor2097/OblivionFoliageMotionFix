@@ -9,3 +9,5 @@ The fix starts enabled. Toggle **ReShade → Add-ons → Oblivion Foliage Motion
 If Ultra+ or another tweak sets `r.Velocity.EnableVertexDeformation` to `0`, restore it to `2` (Auto) so the game uses the corrected motion data.
 
 The shader correction was written with AI.
+
+[MIT license](LICENSE). If you reuse the fix, credit to viktor2097 is appreciated.
