@@ -1,0 +1,13 @@
+/build/
+/.vs/
+__pycache__/
+*.addon64
+*.dxbc
+*.dxil
+*.dll
+*.exe
+*.exp
+*.lib
+*.obj
+*.pdb
+/developer/*.bin
